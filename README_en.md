@@ -2,7 +2,7 @@
 
 > A traceable, evidence-based, phase-gated TNFD disclosure workflow for ESG consultants, sustainability teams, and AI Agents.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE-SCOPE.md)
 [![TNFD v1.0](https://img.shields.io/badge/TNFD-v1.0-blue)](https://tnfd.global)
 [![ENCORE 2025.09](https://img.shields.io/badge/ENCORE-2025.09-green)](https://encorenature.org)
 [![Validate](https://img.shields.io/badge/Claim%20Validation-10%2F10-brightgreen)](#fact-governance)
@@ -188,3 +188,8 @@ For TNFD disclosure consulting needs or collaboration:
 ---
 
 *Maintainer: [Tom](https://github.com/newversionparty-cn) · Issues & PR welcome*
+
+
+## License
+
+The maintainer’s original work is available under [MITNC-1.0](LICENSE). See [scope and prior grants](LICENSE-SCOPE.md) for data, references, other contributions and earlier MIT releases.

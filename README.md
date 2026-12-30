@@ -2,7 +2,7 @@
 
 > 为 ESG 顾问、企业可持续发展团队和 AI Agent 提供可追溯、可验证、可阶段性交付的 TNFD 披露工作流。
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE-SCOPE.md)
 [![TNFD v1.0](https://img.shields.io/badge/TNFD-v1.0-blue)](https://tnfd.global)
 [![ENCORE 2025.09](https://img.shields.io/badge/ENCORE-2025.09-green)](https://encorenature.org)
 [![Validate](https://img.shields.io/badge/Claim%20Validation-10%2F10-brightgreen)](#事实治理)
@@ -217,3 +217,8 @@ TNFD-disclosure：
 ---
 
 *项目维护：[Tom](https://github.com/newversionparty-cn) · Issues & PR welcome*
+
+
+## 许可
+
+项目自有部分采用 [MITNC-1.0](LICENSE)。数据、外部资料、其他贡献及此前的 MIT 授权见[许可范围](LICENSE-SCOPE.md)。
